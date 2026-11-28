@@ -1,61 +1,59 @@
 # 👋 Hi, I’m **Devendra Singh**  
-_Data Analyst | SQL • Python • Excel • Power BI_
+_Java Backend Developer | Spring Boot • Microservices • Kafka • PostgreSQL_
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:3e1f92,100:7f5eff&height=180&section=header&text=Devendra%20Singh%20%7C%20Data%20Analyst&fontSize=34&fontAlignY=35&fontColor=ffffff)
-
----
-
-## 🌐 Portfolio  
-A clean, modern site showcasing my work — built with React + Tailwind.
-
-### 🔗 **https://devendra-coder.github.io/portfolio**
-
-![Portfolio Button](https://img.shields.io/badge/Visit%20Portfolio-6A5ACD?style=for-the-badge&logo=vercel&logoColor=white)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:3e1f92,100:7f5eff&height=180&section=header&text=Devendra%20Singh%20%7C%20Java%20Backend%20Developer&fontSize=30&fontAlignY=35&fontColor=ffffff)
 
 ---
 
 ## 🚀 About Me  
-I analyze data, build models, and create dashboards that turn information into decisions.  
-Most of my work revolves around:
+Computer Science Engineering graduate building backend systems with **Java and Spring Boot**. I work on REST APIs and microservices, and I enjoy the problems that make a backend reliable: handling concurrent requests safely, designing event-driven flows and modelling data cleanly.
 
-- SQL for deep data querying  
-- Power BI for storytelling and dashboards  
-- Python (Pandas) for cleaning and automation  
-- Excel for fast analytics and modeling  
+- Built a microservices social network with an API gateway, a Neo4j connection graph and Kafka events, deployed on Kubernetes
+- Built a hotel booking backend that prevents overbooking with database locking and confirms payments through signed Stripe webhooks
+- Practising data structures and algorithms in Java
 
-I enjoy simplifying complex datasets and designing systems that make insights obvious.
+📫 Open to entry-level Java backend / Spring Boot developer roles.
 
 ---
 
 ## 🔥 Featured Projects  
 
-| Project | Description | Link |
-|--------|-------------|------|
-| **Excel-Job-Salary-Calculator** | Salary estimator dashboard across roles, countries, experience levels. | [GitHub](https://github.com/devendra-coder/excel-job-salary-calculator) |
-| **Data-Jobs-Dashboard** | Power BI dashboard on global data job trends, skills, and salaries. | [GitHub](https://github.com/devendra-coder/data-jobs-dashboard) |
-| **SQL-Data-Analytics-Project** | KPI tracking, medallion architecture, and advanced transformations. | [GitHub](https://github.com/devendra-coder/sql-data-analytics-project) |
-| **SQL-Data-Warehouse-Project** | End-to-end DWH with star schema + ETL design. | [GitHub](https://github.com/devendra-coder/sql-data-warehouse-project) |
-| **Data-Jobs (Dataset + EDA)** | Cleaned dataset and Python EDA workflows for job market analysis. | [GitHub](https://github.com/devendra-coder/data-jobs) |
-| **Front-End-Projects** | Interactive UI components and small apps. | [GitHub](https://github.com/devendra-coder/front-end-projects) |
+| Project | Highlights | Stack |
+|--------|-------------|-------|
+| **[LinkedIn-Microservices](https://github.com/devendra-coder/LinkedIn-Microservices)** | Seven services behind an API gateway that validates JWTs once. Connection graph in Neo4j, Kafka-driven notifications, image uploads via Cloudinary, deployed on K3s (AWS EC2). | Spring Boot, Spring Cloud, Kafka, Neo4j, PostgreSQL, Docker, Kubernetes |
+| **[AirBnb](https://github.com/devendra-coder/AirBnb)** | Hotel booking backend. Pessimistic locking against overbooking, reserve-then-confirm inventory, Stripe Checkout with signed webhooks and refunds, dynamic pricing with the decorator pattern. | Spring Boot, JPA/Hibernate, PostgreSQL, Spring Security, JWT, Stripe |
+
+**Also built (SQL and data)**
+
+- [SQL-Data-Warehouse-Project](https://github.com/devendra-coder/sql-data-warehouse-project): end-to-end data warehouse with a star schema and ETL design
+- [SQL-Data-Analytics-Project](https://github.com/devendra-coder/sql-data-analytics-project): KPI tracking, medallion architecture and advanced transformations
 
 ---
 
 ## 🧰 Toolset  
-**Languages & Analysis**
+**Backend**
 
+![Java](https://img.shields.io/badge/Java-3A3A3A?style=for-the-badge&logo=openjdk&logoColor=orange)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3A3A3A?style=for-the-badge&logo=springboot&logoColor=6DB33F)
+![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-3A3A3A?style=for-the-badge&logo=spring&logoColor=6DB33F)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-3A3A3A?style=for-the-badge&logo=springsecurity&logoColor=6DB33F)
+![Hibernate](https://img.shields.io/badge/Hibernate-3A3A3A?style=for-the-badge&logo=hibernate&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-3A3A3A?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**Databases and Messaging**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3A3A3A?style=for-the-badge&logo=postgresql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-3A3A3A?style=for-the-badge&logo=neo4j&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Kafka-3A3A3A?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-3A3A3A?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3A3A3A?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-3A3A3A?style=for-the-badge&logo=powerbi&logoColor=gold)
-![Excel](https://img.shields.io/badge/Excel-3A3A3A?style=for-the-badge&logo=microsoft-excel&logoColor=green)
 
-**Web & UI**
+**DevOps and Tools**
 
-![HTML](https://img.shields.io/badge/HTML-3A3A3A?style=for-the-badge&logo=html5&logoColor=orange)
-![CSS](https://img.shields.io/badge/CSS-3A3A3A?style=for-the-badge&logo=css3&logoColor=blue)
-![JavaScript](https://img.shields.io/badge/JavaScript-3A3A3A?style=for-the-badge&logo=javascript&logoColor=yellow)
-
-**Versioning**
-
+![Docker](https://img.shields.io/badge/Docker-3A3A3A?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-3A3A3A?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS%20EC2-3A3A3A?style=for-the-badge&logoColor=orange)
+![Maven](https://img.shields.io/badge/Maven-3A3A3A?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-3A3A3A?style=for-the-badge&logo=postman&logoColor=orange)
 ![Git](https://img.shields.io/badge/Git-3A3A3A?style=for-the-badge&logo=git&logoColor=orange)
 ![GitHub](https://img.shields.io/badge/GitHub-3A3A3A?style=for-the-badge&logo=github&logoColor=white)
 
@@ -72,12 +70,13 @@ I enjoy simplifying complex datasets and designing systems that make insights ob
 
 ---
 
-## 🌱 What I'm Improving  
+## 🌱 What I'm Learning Next  
 
-- Advanced Power BI modeling  
-- Python scripting for analytics  
-- Azure fundamentals  
-- Efficient SQL for large datasets  
+- Building a Razorpay-style payment gateway: idempotent APIs, the outbox pattern, webhook retries and SAGA
+- Redis caching and rate limiting
+- Resilience4j: circuit breaker, retry and bulkhead
+- Testing with JUnit, Mockito and Testcontainers
+- Data structures and algorithms in Java
 
 ---
 
@@ -92,8 +91,6 @@ I enjoy simplifying complex datasets and designing systems that make insights ob
 ## ⚡ Fun Stuff  
 
 - Late-night sessions = best sessions  
-- Love cleaning messy datasets  
-- Always chasing more aesthetic dashboards  
 - SQL puzzles beat regular puzzles  
 
 ---
